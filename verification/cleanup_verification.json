@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-10-25T21:33:36.981798+08:00",
+  "ok": true,
+  "final_run": "D:\\env\\tunnelbw_workspace\\annotation_runs\\yundingshan_trial30_temporal_20261025_v3",
+  "protected_final_sha256_verified_count": 737,
+  "protected_core_sha256_verified_count": 8,
+  "model_files_metadata_unchanged": 24,
+  "requirements_exact_matches": 39,
+  "environment_yml_matches_requirements": true,
+  "installer_build_pins_match": true,
+  "final_run_fingerprint_unchanged": true,
+  "database_frames": 30,
+  "database_candidates": 36,
+  "comparison_images": 30,
+  "comparison_http_assets_passed": 320,
+  "live_image_api_passed": 30
+}

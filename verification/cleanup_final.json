@@ -1,0 +1,79 @@
+{
+  "completed_at": "2026-10-25T21:30:52.3798671+08:00",
+  "final_run": "D:\\env\\tunnelbw_workspace\\annotation_runs\\yundingshan_trial30_temporal_20261025_v3",
+  "removed_paths": [
+    "D:\\env\\tunnelbw_workspace\\auto_label_system\\backups",
+    "D:\\env\\tunnelbw_workspace\\annotation_runs\\system_smoke_20261025",
+    "D:\\env\\tunnelbw_workspace\\annotation_runs\\yundingshan_trial30_20261025",
+    "D:\\env\\tunnelbw_workspace\\annotation_runs\\yundingshan_trial30_8class_qwen_final_20261025",
+    "D:\\env\\tunnelbw_workspace\\annotation_runs\\yundingshan_trial30_temporal_20261025",
+    "D:\\env\\tunnelbw_workspace\\annotation_runs\\yundingshan_trial30_temporal_20261025_v2",
+    "D:\\env\\tunnelbw_workspace\\auto_label_system\\configs\\trial_yundingshan30.yaml",
+    "D:\\env\\tunnelbw_workspace\\auto_label_system\\configs\\trial_yundingshan30_8class_qwen_final.yaml",
+    "D:\\env\\tunnelbw_workspace\\auto_label_system\\configs\\trial_yundingshan30_temporal.yaml",
+    "D:\\env\\tunnelbw_workspace\\auto_label_system\\configs\\trial_yundingshan30_temporal_v2.yaml",
+    "D:\\env\\tunnelbw_workspace\\auto_label_system\\installation.log",
+    "D:\\env\\tunnelbw_workspace\\auto_label_system\\server_qwen8_final.error.log",
+    "D:\\env\\tunnelbw_workspace\\auto_label_system\\server_qwen8_final.log",
+    "D:\\env\\tunnelbw_workspace\\auto_label_system\\server_qwen8.error.log",
+    "D:\\env\\tunnelbw_workspace\\auto_label_system\\server_qwen8.log",
+    "D:\\env\\tunnelbw_workspace\\auto_label_system\\server.error.log",
+    "D:\\env\\tunnelbw_workspace\\auto_label_system\\server.log",
+    "D:\\env\\tunnelbw_workspace\\auto_label_system\\temporal_trial_process.json",
+    "D:\\env\\tunnelbw_workspace\\auto_label_system\\temporal_v2_process.json",
+    "D:\\env\\tunnelbw_workspace\\auto_label_system\\temporal_v3_process.json",
+    "D:\\env\\tunnelbw_workspace\\auto_label_system\\verification_environment.log",
+    "D:\\env\\tunnelbw_workspace\\auto_label_system\\verification\\controls",
+    "D:\\env\\tunnelbw_workspace\\auto_label_system\\verification\\browser_result.json",
+    "D:\\env\\tunnelbw_workspace\\auto_label_system\\verification\\code_sha256.json",
+    "D:\\env\\tunnelbw_workspace\\auto_label_system\\verification\\live_ui.png",
+    "D:\\env\\tunnelbw_workspace\\auto_label_system\\verification\\qwen8_browser_regression.json",
+    "D:\\env\\tunnelbw_workspace\\auto_label_system\\verification\\qwen8_trial_report.json",
+    "D:\\env\\tunnelbw_workspace\\auto_label_system\\verification\\resume_check.log",
+    "D:\\env\\tunnelbw_workspace\\auto_label_system\\verification\\summary.json",
+    "D:\\env\\tunnelbw_workspace\\auto_label_system\\verification\\ui_fixture.png",
+    "D:\\env\\tunnelbw_workspace\\annotation_runs\\temporal30_20261025.stderr.log",
+    "D:\\env\\tunnelbw_workspace\\annotation_runs\\temporal30_20261025.stdout.log",
+    "D:\\env\\tunnelbw_workspace\\annotation_runs\\temporal30_v2_20261025.stderr.log",
+    "D:\\env\\tunnelbw_workspace\\annotation_runs\\temporal30_v2_20261025.stdout.log",
+    "D:\\env\\tunnelbw_workspace\\auto_label_system_code_20261025.zip",
+    "D:\\env\\tunnelbw_workspace\\auto_label_system_code_qwen8_20261025.zip",
+    "D:\\env\\tunnelbw_workspace\\auto_label_system\\tests\\__pycache__",
+    "D:\\env\\tunnelbw_workspace\\auto_label_system\\tunnel_labeler\\__pycache__"
+  ],
+  "removed_files": 1519,
+  "removed_bytes": 91014779,
+  "staged_cleanup_paths": [
+    "C:\\Users\\47091\\Documents\\ChatGPT\\tunnelbw\\autolabel_system\\configs\\trial_yundingshan30_temporal.yaml",
+    "C:\\Users\\47091\\Documents\\ChatGPT\\tunnelbw\\autolabel_system\\configs\\trial_yundingshan30_temporal_v2.yaml",
+    "C:\\Users\\47091\\Documents\\ChatGPT\\tunnelbw\\autolabel_system\\__pycache__",
+    "C:\\Users\\47091\\Documents\\ChatGPT\\tunnelbw\\autolabel_system\\tests\\__pycache__",
+    "C:\\Users\\47091\\Documents\\ChatGPT\\tunnelbw\\autolabel_system\\tunnel_labeler\\__pycache__"
+  ],
+  "moved_final_logs": [
+    {
+      "source": "D:\\env\\tunnelbw_workspace\\annotation_runs\\temporal30_v3_20261025.stdout.log",
+      "destination": "D:\\env\\tunnelbw_workspace\\annotation_runs\\yundingshan_trial30_temporal_20261025_v3\\logs\\temporal30_v3_20261025.stdout.log",
+      "sha256": "9160EF51A5DF498341C901BD8936C8E1289F6BE9F161C7D7877D84DE91CAF43D"
+    },
+    {
+      "source": "D:\\env\\tunnelbw_workspace\\annotation_runs\\temporal30_v3_20261025.stderr.log",
+      "destination": "D:\\env\\tunnelbw_workspace\\annotation_runs\\yundingshan_trial30_temporal_20261025_v3\\logs\\temporal30_v3_20261025.stderr.log",
+      "sha256": "E1DD04B86EDBD4E42313052EF37B5860874109BF00D7945353AEEB1BC7E8E5C4"
+    }
+  ],
+  "requirement_pins": 39,
+  "protected_directories": [
+    "D:\\env\\tunnelbw_workspace\\annotation_runs\\yundingshan_trial30_temporal_20261025_v3",
+    "D:\\env\\tunnelbw_workspace\\.venv_autolabel",
+    "D:\\env\\tunnelbw_workspace\\Grounded-SAM-2-main",
+    "D:\\env\\tunnelbw_workspace\\qwen_van_review",
+    "D:\\env\\tunnelbw_workspace\\label_checkbyperson"
+  ],
+  "stopped_old_comparison_pids": [
+    63036,
+    18524
+  ],
+  "final_ui_pid": 36112,
+  "note": "Final results, core inference code, local models and formal dataset retained. Comparison baseline assets are embedded in the final run."
+}

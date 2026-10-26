@@ -1,0 +1,37 @@
+{
+  "passed": true,
+  "url": "http://127.0.0.1:7876/comparison/",
+  "run": "D:\\env\\tunnelbw_workspace\\annotation_runs\\yundingshan_trial30_temporal_20261025_v3",
+  "images": 30,
+  "objects_checked": 36,
+  "temporal_objects_checked": 36,
+  "assets_checked": 320,
+  "retained": 17,
+  "deleted": 12,
+  "uncertain": 7,
+  "restored_frames": [
+    140,
+    250,
+    270
+  ],
+  "pending_frames": [
+    120,
+    130,
+    150,
+    260
+  ],
+  "original_retained_preserved": 10,
+  "filters": {
+    "restored": 3,
+    "protected": 3,
+    "uncertain": 4,
+    "all": 30
+  },
+  "quality_status": "needs_improvement",
+  "current_historical_qa_separated": true,
+  "browser_errors": [],
+  "resource_failures": [],
+  "request_failures": [],
+  "superseded_image_requests_cancelled": 24,
+  "cancelled_request_note": "ERR_ABORTED from immediately superseded image src during view/frame changes; all target assets independently returned HTTP 200 image responses."
+}

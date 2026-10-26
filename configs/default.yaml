@@ -1,0 +1,86 @@
+# Paths are relative to this file; ${workspace} is the model workspace.
+version: 1
+inputs: []
+output: ${workspace}/annotation_runs/example
+sampling:
+  stride: 10
+  max_frames: 0
+  crop_xyxy: null
+  crop_aspect: null
+  max_side: 0
+  jpeg_quality: 95
+detection:
+  device: cuda
+  dino_model: ${workspace}/Grounded-SAM-2-main/Grounded-SAM-2-main/models/grounding-dino-tiny
+  sam2_repo: ${workspace}/Grounded-SAM-2-main/Grounded-SAM-2-main
+  sam2_checkpoint: ${workspace}/Grounded-SAM-2-main/Grounded-SAM-2-main/checkpoints/sam2.1_hiera_large.pt
+  sam2_config: configs/sam2.1/sam2.1_hiera_l.yaml
+  box_threshold: 0.3
+  text_threshold: 0.25
+  nms_iou: 0.5
+  max_objects: 50
+  min_mask_pixels: 4
+  box_source: sam2
+semantic:
+  enabled: true
+  device: cuda
+  model_path: ${workspace}/qwen_van_review/models/Qwen3-VL-8B-Instruct
+  load_in_4bit: true
+  batch_size: 4
+  recheck_batch_size: 2
+  min_pixels: 65536
+  max_pixels: 393216
+  max_new_tokens: 224
+  minimum_free_gpu_mib: 9216
+  wait_for_gpu: true
+  apply_policy: qwen_final
+  mode: verify_classify
+  temporal:
+    enabled: true
+    offset_seconds: [0.4, 0.8, 1.6, 2.4, 3.2]
+    step_frames: 2
+    max_views_per_direction: 2
+export:
+  previews: true
+  review_flush_count: 25
+classes:
+- id: 0
+  name: bus
+  definition: 中大型客车、城市公交车与长途大巴。
+  prompts:
+  - bus
+- id: 1
+  name: bicycle
+  definition: 自行车本体，包括有人骑行的自行车；不包含骑行者人体。
+  prompts:
+  - bicycle
+- id: 2
+  name: car
+  definition: 轿车、SUV、普通家用MPV、面包型小客车等小型乘用汽车；不包含以货斗或货厢载货的车辆。
+  prompts:
+  - car
+- id: 3
+  name: motorcycle
+  definition: 摩托车或机动踏板车本体；不包含骑行者人体。
+  prompts:
+  - motorcycle
+- id: 4
+  name: person
+  definition: 行人、站立或行走的人与道路工作人员；骑自行车或摩托车的人归rider。
+  prompts:
+  - person
+- id: 5
+  name: rider
+  definition: 骑自行车或摩托车的人体，包括骑乘者；以人体为框主体，车辆本体分别归bicycle或motorcycle。
+  prompts:
+  - rider
+- id: 6
+  name: train
+  definition: 有轨列车、火车或有轨电车；不包含普通公路车辆。
+  prompts:
+  - train
+- id: 7
+  name: truck
+  definition: 载货汽车，包括皮卡、独立硬质货厢货车、轻型篷布货车、中重型货车、牵引车、罐车、自卸车。
+  prompts:
+  - truck

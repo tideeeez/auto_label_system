@@ -1,0 +1,63 @@
+# Final temporal v3 runtime, verified on Windows x64 / Python 3.10.
+# GroundingDINO Tiny + SAM 2.1 Large + Qwen3-VL-8B-Instruct (NF4).
+# Pins include this pipeline's active dependency closure, not the whole shared
+# tunnelbw environment. No CLIP, SAM3 or DepthAnything is required.
+# Install: python -m pip install -r requirements.txt
+--extra-index-url https://download.pytorch.org/whl/cu128
+
+# CUDA inference
+torch==2.7.1+cu128
+torchvision==0.22.1+cu128
+numpy==1.26.4
+Pillow==12.3.0
+opencv-python==4.11.0.86
+scipy==1.15.3
+pycocotools==2.0.10
+
+# GroundingDINO (Transformers implementation) and Qwen
+transformers==4.57.6
+tokenizers==0.22.2
+huggingface-hub==0.36.2
+safetensors==0.8.0
+accelerate==1.14.0
+bitsandbytes==0.50.2
+
+# Local SAM2 configuration and file I/O
+hydra-core==1.3.2
+omegaconf==2.3.1
+antlr4-python3-runtime==4.9.3
+iopath==0.1.10
+portalocker==4.4.0
+PyYAML==6.0.2
+
+# Remaining runtime dependencies, locked to the working environment
+tqdm==4.67.1
+packaging==26.3
+filelock==3.32.3
+fsspec==2026.7.0
+typing_extensions==4.16.0
+psutil==7.2.2
+regex==2026.9.29
+requests==2.34.2
+urllib3==2.8.0
+charset-normalizer==3.5.2
+idna==3.20
+certifi==2026.7.22
+Jinja2==3.1.6
+MarkupSafe==3.0.3
+networkx==3.4.2
+sympy==1.14.0
+mpmath==1.3.0
+colorama==0.4.6
+
+# Build tools for the local SAM-2 editable install
+setuptools==75.8.2
+wheel==0.48.0
+
+# SAM-2==1.0 must come from the existing local source, not a PyPI namesake.
+# install.ps1 installs it after these requirements with SAM2_BUILD_CUDA=0,
+# --no-deps and --no-build-isolation. Manual PowerShell equivalent:
+# $env:SAM2_BUILD_CUDA = '0'
+# python -m pip install --no-deps --no-build-isolation -e '..\Grounded-SAM-2-main\Grounded-SAM-2-main'
+# The HTTP UI uses Python's standard library. Node/Playwright are optional
+# browser test tools. Model weights are separate from pip packages.

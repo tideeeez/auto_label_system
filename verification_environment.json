@@ -1,0 +1,276 @@
+{
+  "ok": true,
+  "workspace": "D:\\env\\tunnelbw_workspace",
+  "python": {
+    "executable": "D:\\env\\tunnelbw_workspace\\.venv_autolabel\\Scripts\\python.exe",
+    "version": "3.10.22",
+    "prefix": "D:\\env\\tunnelbw_workspace\\.venv_autolabel",
+    "base_prefix": "D:\\edge_brower_download\\anaconda\\envs\\tunnelbw"
+  },
+  "packages": {
+    "torch": {
+      "expected": "2.7.1+cu128",
+      "version": "2.7.1+cu128",
+      "location": "D:\\edge_brower_download\\anaconda\\envs\\tunnelbw\\lib\\site-packages",
+      "matches": true
+    },
+    "torchvision": {
+      "expected": "0.22.1+cu128",
+      "version": "0.22.1+cu128",
+      "location": "D:\\edge_brower_download\\anaconda\\envs\\tunnelbw\\lib\\site-packages",
+      "matches": true
+    },
+    "numpy": {
+      "expected": "1.26.4",
+      "version": "1.26.4",
+      "location": "D:\\edge_brower_download\\anaconda\\envs\\tunnelbw\\lib\\site-packages",
+      "matches": true
+    },
+    "transformers": {
+      "expected": "4.57.6",
+      "version": "4.57.6",
+      "location": "D:\\env\\tunnelbw_workspace\\.venv_autolabel\\lib\\site-packages",
+      "matches": true
+    },
+    "tokenizers": {
+      "expected": "0.22.2",
+      "version": "0.22.2",
+      "location": "D:\\env\\tunnelbw_workspace\\.venv_autolabel\\lib\\site-packages",
+      "matches": true
+    },
+    "huggingface-hub": {
+      "expected": "0.36.2",
+      "version": "0.36.2",
+      "location": "D:\\env\\tunnelbw_workspace\\.venv_autolabel\\lib\\site-packages",
+      "matches": true
+    },
+    "safetensors": {
+      "expected": "0.8.0",
+      "version": "0.8.0",
+      "location": "D:\\edge_brower_download\\anaconda\\envs\\tunnelbw\\lib\\site-packages",
+      "matches": true
+    },
+    "accelerate": {
+      "expected": "1.14.0",
+      "version": "1.14.0",
+      "location": "D:\\env\\tunnelbw_workspace\\.venv_autolabel\\lib\\site-packages",
+      "matches": true
+    },
+    "bitsandbytes": {
+      "expected": "0.50.2",
+      "version": "0.50.2",
+      "location": "D:\\env\\tunnelbw_workspace\\.venv_autolabel\\lib\\site-packages",
+      "matches": true
+    },
+    "hydra-core": {
+      "expected": "1.3.2",
+      "version": "1.3.2",
+      "location": "D:\\edge_brower_download\\anaconda\\envs\\tunnelbw\\lib\\site-packages",
+      "matches": true
+    },
+    "iopath": {
+      "expected": "0.1.10",
+      "version": "0.1.10",
+      "location": "D:\\edge_brower_download\\anaconda\\envs\\tunnelbw\\lib\\site-packages",
+      "matches": true
+    },
+    "Pillow": {
+      "expected": "12.3.0",
+      "version": "12.3.0",
+      "location": "D:\\edge_brower_download\\anaconda\\envs\\tunnelbw\\lib\\site-packages",
+      "matches": true
+    },
+    "opencv-python": {
+      "expected": "4.11.0.86",
+      "version": "4.11.0.86",
+      "location": "D:\\edge_brower_download\\anaconda\\envs\\tunnelbw\\lib\\site-packages",
+      "matches": true
+    },
+    "PyYAML": {
+      "expected": "6.0.2",
+      "version": "6.0.2",
+      "location": "D:\\edge_brower_download\\anaconda\\envs\\tunnelbw\\lib\\site-packages",
+      "matches": true
+    },
+    "pycocotools": {
+      "expected": "2.0.10",
+      "version": "2.0.10",
+      "location": "D:\\edge_brower_download\\anaconda\\envs\\tunnelbw\\lib\\site-packages",
+      "matches": true
+    },
+    "SAM-2": {
+      "expected": "1.0",
+      "version": "1.0",
+      "location": "D:\\env\\tunnelbw_workspace\\.venv_autolabel\\lib\\site-packages",
+      "matches": true
+    }
+  },
+  "imports": {
+    "torch": {
+      "ok": true,
+      "file": "D:\\edge_brower_download\\anaconda\\envs\\tunnelbw\\lib\\site-packages\\torch\\__init__.py"
+    },
+    "torchvision": {
+      "ok": true,
+      "file": "D:\\edge_brower_download\\anaconda\\envs\\tunnelbw\\lib\\site-packages\\torchvision\\__init__.py"
+    },
+    "transformers": {
+      "ok": true,
+      "file": "D:\\env\\tunnelbw_workspace\\.venv_autolabel\\lib\\site-packages\\transformers\\__init__.py"
+    },
+    "bitsandbytes": {
+      "ok": true,
+      "file": "D:\\env\\tunnelbw_workspace\\.venv_autolabel\\lib\\site-packages\\bitsandbytes\\__init__.py"
+    },
+    "accelerate": {
+      "ok": true,
+      "file": "D:\\env\\tunnelbw_workspace\\.venv_autolabel\\lib\\site-packages\\accelerate\\__init__.py"
+    },
+    "numpy": {
+      "ok": true,
+      "file": "D:\\edge_brower_download\\anaconda\\envs\\tunnelbw\\lib\\site-packages\\numpy\\__init__.py"
+    },
+    "cv2": {
+      "ok": true,
+      "file": "D:\\edge_brower_download\\anaconda\\envs\\tunnelbw\\lib\\site-packages\\cv2\\__init__.py"
+    },
+    "PIL": {
+      "ok": true,
+      "file": "D:\\edge_brower_download\\anaconda\\envs\\tunnelbw\\lib\\site-packages\\PIL\\__init__.py"
+    },
+    "yaml": {
+      "ok": true,
+      "file": "D:\\edge_brower_download\\anaconda\\envs\\tunnelbw\\lib\\site-packages\\yaml\\__init__.py"
+    },
+    "pycocotools.mask": {
+      "ok": true,
+      "file": "D:\\edge_brower_download\\anaconda\\envs\\tunnelbw\\lib\\site-packages\\pycocotools\\mask.py"
+    },
+    "sam2": {
+      "ok": true,
+      "file": "D:\\env\\tunnelbw_workspace\\Grounded-SAM-2-main\\Grounded-SAM-2-main\\sam2\\__init__.py"
+    }
+  },
+  "cuda": {
+    "available": true,
+    "torch_cuda": "12.8",
+    "device_count": 1,
+    "devices": [
+      {
+        "index": 0,
+        "name": "NVIDIA GeForce RTX 5060 Ti",
+        "compute_capability": [
+          12,
+          0
+        ],
+        "total_memory_gib": 15.93,
+        "free_memory_gib": 14.82,
+        "bfloat16_supported": true
+      }
+    ]
+  },
+  "models": {
+    "grounding_dino": {
+      "directory": "D:\\env\\tunnelbw_workspace\\Grounded-SAM-2-main\\Grounded-SAM-2-main\\models\\grounding-dino-tiny",
+      "files": [
+        {
+          "file": "config.json",
+          "exists": true,
+          "bytes": 1644
+        },
+        {
+          "file": "model.safetensors",
+          "exists": true,
+          "bytes": 689359096
+        },
+        {
+          "file": "preprocessor_config.json",
+          "exists": true,
+          "bytes": 457
+        },
+        {
+          "file": "tokenizer.json",
+          "exists": true,
+          "bytes": 711396
+        }
+      ],
+      "ok": true
+    },
+    "sam2": {
+      "directory": "D:\\env\\tunnelbw_workspace\\Grounded-SAM-2-main\\Grounded-SAM-2-main",
+      "files": [
+        {
+          "file": "sam2/build_sam.py",
+          "exists": true,
+          "bytes": 6160
+        },
+        {
+          "file": "sam2/configs/sam2.1/sam2.1_hiera_l.yaml",
+          "exists": true,
+          "bytes": 3798
+        },
+        {
+          "file": "checkpoints/sam2.1_hiera_large.pt",
+          "exists": true,
+          "bytes": 898083611
+        }
+      ],
+      "ok": true
+    },
+    "qwen3_vl": {
+      "directory": "D:\\env\\tunnelbw_workspace\\qwen_van_review\\models\\Qwen3-VL-8B-Instruct",
+      "files": [
+        {
+          "file": "config.json",
+          "exists": true,
+          "bytes": 1474
+        },
+        {
+          "file": "preprocessor_config.json",
+          "exists": true,
+          "bytes": 390
+        },
+        {
+          "file": "tokenizer.json",
+          "exists": true,
+          "bytes": 7032403
+        },
+        {
+          "file": "chat_template.json",
+          "exists": true,
+          "bytes": 5499
+        },
+        {
+          "file": "model.safetensors.index.json",
+          "exists": true,
+          "bytes": 67759
+        },
+        {
+          "file": "model-00001-of-00004.safetensors",
+          "exists": true,
+          "bytes": 4902275944
+        },
+        {
+          "file": "model-00002-of-00004.safetensors",
+          "exists": true,
+          "bytes": 4915962496
+        },
+        {
+          "file": "model-00003-of-00004.safetensors",
+          "exists": true,
+          "bytes": 4999831048
+        },
+        {
+          "file": "model-00004-of-00004.safetensors",
+          "exists": true,
+          "bytes": 2716270024
+        }
+      ],
+      "ok": true
+    }
+  },
+  "errors": [],
+  "warnings": [
+    "SAM 2 CUDA extensions are disabled on this Windows setup; the core segmentation model runs with PyTorch CUDA. Optional connected-component postprocessing is unavailable."
+  ]
+}
